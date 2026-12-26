@@ -1,11 +1,11 @@
-<a href="https://github.com/akshayabhavika153/Portfolio">
+<a href="https://akshayabhavika153.github.io/Portfolio/">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-phone.webp">
   <img src="assets/banner-wide.webp" width="100%" alt="Hi, I’m Akshaya, a recent MSc graduate in Robotics and AI. I teach machines to help people. A blue and purple robot holding a portfolio sign looks around, hops and spins.">
 </picture>
 </a>
 
-<p align="center"><a href="https://github.com/akshayabhavika153/Portfolio">Portfolio</a> · <a href="https://www.linkedin.com/in/akshayabhavika/">LinkedIn</a></p>
+<p align="center"><a href="https://akshayabhavika153.github.io/Portfolio/">Portfolio</a> · <a href="https://www.linkedin.com/in/akshayabhavika/">LinkedIn</a></p>
 
 ### Selected work
 
