@@ -20,7 +20,7 @@
   </tr>
   <tr>
     <td width="150"><a href="https://github.com/akshayabhavika153/ENG5220-Real-Time-Embedded-Programming_Haptic_Navigation_Vest"><img src="assets/vest.webp" width="130" alt=""></a></td>
-    <td><a href="https://github.com/akshayabhavika153/ENG5220-Real-Time-Embedded-Programming_Haptic_Navigation_Vest"><b>Haptic navigation vest</b></a><br>A vest that lets visually impaired people feel what is ahead. Built by a team of five at the University of Glasgow.<br><sub>C++ · Raspberry Pi · LiDAR</sub></td>
+    <td><a href="https://github.com/akshayabhavika153/ENG5220-Real-Time-Embedded-Programming_Haptic_Navigation_Vest"><b>Haptic navigation vest</b></a><br>A vest that vibrates when something is within 1 metre, for visually impaired people. Built by a team of five at the University of Glasgow.<br><sub>C++ · Raspberry Pi · LiDAR</sub></td>
   </tr>
   <tr>
     <td width="150"><a href="https://github.com/akshayabhavika153/airline-tweet-sentiment"><img src="assets/airline.webp" width="130" alt=""></a></td>
